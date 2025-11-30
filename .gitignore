@@ -1,0 +1,83 @@
+# ROS2 specific
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+ros2_ws/src/build/
+ros2_ws/src/install/
+ros2_ws/src/log/
+
+# Model files
+ros2_ws/src/blunt_dissection_perception/blunt_dissection_perception/models/best_segformer_rgbd.pth
+ros2_ws/src/blunt_dissection_perception/blunt_dissection_perception/models/best_unet_rgbd.pth
+
+# Colcon
+.colcon_install_layout
+COLCON_IGNORE
+
+# ROS / ROS2
+devel/
+*.launch.py.swp
+*.autosave
+*.bag
+*.user
+*.pyc
+*.pyo
+__pycache__/
+*.egg-info/
+.catkin_workspace
+.catkin_tools/
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+CMakeLists.txt.user
+qtcreator-build-*
+.ropeproject
+
+# Python
+*.py[cod]
+*$py.class
+*.so
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+*.egg
+.eggs/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# Docker
+.dockerignore
+
+# Logs
+*.log
+*.html
+cisstLog.txt
+
+# Build artifacts
+*/build/*
+*/lib/*
+*/msg_gen/*
+*/srv_gen/*
+*/bin/*
+
+# System files
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.backup

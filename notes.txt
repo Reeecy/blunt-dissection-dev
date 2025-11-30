@@ -1,0 +1,17 @@
+You can see the nodes in the ros2_ws/src/blunt_dissection_perception/blunt_dissection_perception/
+The pipeline is in the launch folder
+
+The RGBD cam has a fixed position, we setup it one time:
+
+ros2 run tf2_ros static_transform_publisher \
+   x y z roll pitch yaw \
+   robot_base_link camera_color_optical_frame
+
+this is what im currently using:
+ros2 run tf2_ros static_transform_publisher \
+   0.20 0.00 0.30  0 0 0 \
+   robot_base_link camera_color_optical_frame
+
+
+
+

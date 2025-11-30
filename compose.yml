@@ -1,0 +1,29 @@
+services:
+  ros2_dev:
+    build:
+      context: ./docker
+      dockerfile: Dockerfile
+    container_name: blunt_dissection_dev
+
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - capabilities: [gpu]
+    runtime: nvidia
+
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+      - NVIDIA_DRIVER_CAPABILITIES=all
+      - DISPLAY=host.docker.internal:0.0
+      - QT_X11_NO_MITSHM=1
+
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix
+      - ./ros2_ws:/workspace/ros2_ws
+      - /dev/bus/usb:/dev/bus/usb # RealSense
+
+    network_mode: host
+    privileged: true
+    stdin_open: true
+    tty: true
